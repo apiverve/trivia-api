@@ -25,10 +25,12 @@ declare module '@apiverve/trivia' {
 
 
   interface TriviaGeneratorData {
-      question: null | string;
-      answer:   null | string;
-      options:  (null | string)[];
-      category: null | string;
+      question:     null | string;
+      answer:       null | string;
+      options:      (null | string)[];
+      answerIndex:  number | null;
+      answerLetter: null | string;
+      category:     null | string;
   }
 
   export default class triviaWrapper {
