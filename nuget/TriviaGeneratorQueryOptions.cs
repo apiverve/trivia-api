@@ -11,7 +11,7 @@ namespace APIVerve.API.TriviaGenerator
     public class TriviaGeneratorQueryOptions
     {
         /// <summary>
-        /// The category of the trivia question
+        /// The category of the trivia question. Short names are accepted too: science or technology (science-technology), religion, tv, kids, games
         /// </summary>
         [JsonProperty("category")]
         public string Category { get; set; }

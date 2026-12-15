@@ -41,6 +41,12 @@ namespace APIVerve.API.TriviaGenerator
         [JsonProperty("options")]
         public string[] Options { get; set; }
 
+        [JsonProperty("answerIndex")]
+        public long? AnswerIndex { get; set; }
+
+        [JsonProperty("answerLetter")]
+        public string AnswerLetter { get; set; }
+
         [JsonProperty("category")]
         public string Category { get; set; }
     }
