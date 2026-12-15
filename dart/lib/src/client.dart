@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/trivia?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [category] - The category of the trivia question
+/// * [category] - The category of the trivia question. Short names are accepted too: science or technology (science-technology), religion, tv, kids, games
 class TriviaClient {
   final String apiKey;
   final String baseUrl;

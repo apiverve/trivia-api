@@ -59,12 +59,16 @@ class TriviaData {
   String? question;
   String? answer;
   List<String>? options;
+  num? answerIndex;
+  String? answerLetter;
   String? category;
 
   TriviaData({
     this.question,
     this.answer,
     this.options,
+    this.answerIndex,
+    this.answerLetter,
     this.category,
   });
 
@@ -72,6 +76,8 @@ class TriviaData {
       question: json['question'],
       answer: json['answer'],
       options: (json['options'] as List?)?.cast<String>(),
+      answerIndex: json['answerIndex'],
+      answerLetter: json['answerLetter'],
       category: json['category'],
     );
 }
