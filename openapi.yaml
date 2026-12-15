@@ -29,7 +29,10 @@ paths:
           schema:
             type: string
           required: false
-          description: The category of the trivia question
+          description: >-
+            The category of the trivia question. Short names are accepted too:
+            science or technology (science-technology), religion, tv, kids,
+            games
           example: general
       responses:
         '200':
@@ -53,12 +56,16 @@ paths:
                 error: null
                 data:
                   question: >-
-                    Is the Pink Cadillac the trademark of Mary Kay beauty
-                    products?
-                  answer: 'Yes'
+                    This president, who is often called the Great Emancipator,
+                    was the first US President to impose an income tax.
+                  answer: Lincoln
                   options:
-                    - A Yes
-                    - B No
+                    - A Wilson
+                    - B Hayes
+                    - C Lincoln
+                    - D Jackson
+                  answerIndex: 2
+                  answerLetter: C
                   category: general
         '401':
           description: Your request was not authorized, or your API Key was invalid
