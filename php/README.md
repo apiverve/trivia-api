@@ -69,12 +69,16 @@ $client = new Client(
   "status": "ok",
   "error": null,
   "data": {
-    "question": "Is the Pink Cadillac the trademark of Mary Kay beauty products?",
-    "answer": "Yes",
+    "question": "This president, who is often called the Great Emancipator, was the first US President to impose an income tax.",
+    "answer": "Lincoln",
     "options": [
-      "A Yes",
-      "B No"
+      "A Wilson",
+      "B Hayes",
+      "C Lincoln",
+      "D Jackson"
     ],
+    "answerIndex": 2,
+    "answerLetter": "C",
     "category": "general"
   }
 }
